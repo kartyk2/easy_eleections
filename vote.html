@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Vote</title>
+
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body>
+
+  <div class="container form-page">
+
+    <h1>Cast Your Vote</h1>
+
+    <div class="card">
+
+      <input
+        type="text"
+        id="aadhaar"
+        placeholder="Enter Aadhaar Number"
+      />
+
+      <button id="otp-btn">
+        Request OTP
+      </button>
+
+    </div>
+
+    <div class="card hidden" id="otp-section">
+
+      <input
+        type="text"
+        id="otp"
+        placeholder="Enter OTP"
+      />
+
+      <button id="verify-btn">
+        Verify OTP
+      </button>
+
+    </div>
+
+    <div class="card hidden" id="candidate-section">
+
+      <h2>Select Candidate</h2>
+
+      <div id="candidate-list"></div>
+
+      <button id="submit-vote">
+        Submit Vote
+      </button>
+
+    </div>
+
+    <div id="status"></div>
+
+  </div>
+
+  <script src="/assets/vote.js"></script>
+
+</body>
+</html>
